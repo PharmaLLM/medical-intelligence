@@ -1,0 +1,7 @@
+.data/
+.claude/
+.gitnexus/
+node_modules/
+mcp.local.json
+dist/
+.DS_Store

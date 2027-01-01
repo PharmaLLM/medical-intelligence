@@ -1,0 +1,55 @@
+{
+  "enabled": false,
+  "servers": [
+    {
+      "id": "pharmcube-medical",
+      "label": "医药魔方 · 医疗数据",
+      "url": "https://mcp-openapi.pharmcube.com/mcp",
+      "enabled": false,
+      "headers": {
+        "Authorization": { "env": "MI_MCP_TOKEN_PHARMCUBE_MEDICAL", "prefix": "Bearer " }
+      },
+      "actions": {}
+    },
+    {
+      "id": "patsnap-life-sciences",
+      "label": "智慧芽 · 生命科学",
+      "url": "https://connect.zhihuiya.com/096456/logic-mcp",
+      "enabled": false,
+      "headers": {
+        "Authorization": { "env": "MI_MCP_TOKEN_PATSNAP_LIFE_SCIENCES", "prefix": "Bearer " }
+      },
+      "actions": {}
+    },
+    {
+      "id": "patsnap-literature",
+      "label": "智慧芽 · 专利与文献融合检索",
+      "url": "https://connect.zhihuiya.com/2b0355/logic-mcp",
+      "enabled": false,
+      "headers": {
+        "Authorization": { "env": "MI_MCP_TOKEN_PATSNAP_LITERATURE", "prefix": "Bearer " }
+      },
+      "actions": {}
+    },
+    {
+      "id": "pharmcube-sales",
+      "label": "医药魔方 · 销售数据库",
+      "url": "https://agent-mcp-platform.pharmcube.com/mcp",
+      "enabled": false,
+      "headers": {
+        "Authorization": { "env": "MI_MCP_TOKEN_PHARMCUBE_SALES", "prefix": "Bearer " }
+      },
+      "actions": {}
+    },
+    {
+      "id": "yaozhi",
+      "label": "药智网 · 仿制药品种评估",
+      "url": "https://api.yaozh.com/v1/mcptools/mcp",
+      "enabled": false,
+      "headers": {
+        "Authorization": { "env": "MI_MCP_TOKEN_YAOZHI", "prefix": "Bearer " }
+      },
+      "actions": {}
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "servers": [
+    {
+      "id": "literature",
+      "label": "医学文献服务",
+      "url": "https://literature.example.org/mcp",
+      "headers": {
+        "Authorization": { "env": "MI_MCP_TOKEN_LITERATURE", "prefix": "Bearer " }
+      },
+      "actions": {
+        "search": { "tool": "search_literature" },
+        "article": { "tool": "read_article" }
+      }
+    },
+    {
+      "id": "trials",
+      "label": "临床试验服务",
+      "url": "https://trials.example.org/mcp",
+      "headers": {
+        "Authorization": { "env": "MI_MCP_TOKEN_TRIALS", "prefix": "Bearer " }
+      },
+      "actions": {
+        "trial": { "tool": "read_trial" }
+      }
+    },
+    {
+      "id": "disclosures",
+      "label": "会议与企业披露服务",
+      "url": "https://disclosures.example.org/mcp",
+      "headers": {
+        "Authorization": { "env": "MI_MCP_TOKEN_DISCLOSURES", "prefix": "Bearer " }
+      },
+      "actions": {
+        "meeting": { "tool": "search_meetings" },
+        "competitor": { "tool": "search_competitors" }
+      }
+    }
+  ]
+}
